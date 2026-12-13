@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Туристична агенція Мандрівка: тури Україною, на море і за кордон. Раннє бронювання зі знижкою 10%.">
+  <title>Мандрівка - туристична агенція</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="icon" href="img/favicon.svg">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- шапка -->
+  <header class="top py-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <h1 class="m-0"><a href="#" class="logo text-decoration-none"><i class="bi bi-airplane-fill"></i> Мандрівка</a></h1>
+      <div class="text-white small">
+        <i class="bi bi-telephone"></i> +38 (050) 123-45-67 &nbsp;
+        <i class="bi bi-clock"></i> Пн-Сб 9:00-19:00
+      </div>
+    </div>
+  </header>
+
+  <!-- меню -->
+  <nav class="navbar navbar-expand-lg navbar-dark menu">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="#"><i class="bi bi-house"></i> Головна</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="bi bi-globe"></i> Тури</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Україна</a></li>
+              <li><a class="dropdown-item" href="#">Море</a></li>
+              <li><a class="dropdown-item" href="#">Гори</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Гарячі тури</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-percent"></i> Акції</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts"><i class="bi bi-envelope"></i> Контакти</a></li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Куди їдемо?">
+          <button class="btn btn-warning" type="submit" aria-label="Пошук"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <div class="row">
+      <!-- ліва колонка -->
+      <aside class="col-md-4 col-lg-3 mb-4">
+        <div class="card mb-3">
+          <div class="card-header fw-bold"><i class="bi bi-funnel"></i> Напрямки</div>
+          <div class="list-group list-group-flush">
+            <a href="#" class="list-group-item list-group-item-action">Карпати <span class="badge bg-secondary float-end">12</span></a>
+            <a href="#" class="list-group-item list-group-item-action">Одеса <span class="badge bg-secondary float-end">8</span></a>
+            <a href="#" class="list-group-item list-group-item-action">Львів <span class="badge bg-secondary float-end">10</span></a>
+            <a href="#" class="list-group-item list-group-item-action">Єгипет <span class="badge bg-secondary float-end">6</span></a>
+            <a href="#" class="list-group-item list-group-item-action">Туреччина <span class="badge bg-secondary float-end">9</span></a>
+          </div>
+        </div>
+        <div class="alert alert-warning">
+          <h2 class="h5"><i class="bi bi-gift"></i> Раннє бронювання</h2>
+          Знижка 10% при оплаті туру за 2 місяці до поїздки.
+        </div>
+      </aside>
+
+      <!-- центральна колонка -->
+      <main class="col-md-8 col-lg-9">
+        <div id="slider" class="carousel slide mb-4" data-bs-ride="carousel">
+          <div class="carousel-inner rounded">
+            <div class="carousel-item active slide1">
+              <h2>Літо в Карпатах</h2>
+              <p>Тури вихідного дня від 2500 грн</p>
+            </div>
+            <div class="carousel-item slide2">
+              <h2>Відпочинок на морі</h2>
+              <p>Туреччина і Єгипет з вильотом з Кишинева</p>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#slider" data-bs-slide="prev" aria-label="Попередній слайд">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#slider" data-bs-slide="next" aria-label="Наступний слайд">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <h2 class="h4 mb-3">Популярні тури</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4" id="tours">
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/carpathians.svg" class="card-img-top" alt="Карпати">
+              <div class="card-body">
+                <h3 class="card-title h5">Карпати, Яремче</h3>
+                <p class="card-text small">3 дні, проживання і сніданки.</p>
+                <p class="price">2 500 грн</p>
+                <a href="#" class="btn btn-primary btn-sm">Детальніше</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/sea.svg" class="card-img-top" alt="Одеса">
+              <div class="card-body">
+                <h3 class="card-title h5">Одеса <span class="badge bg-danger">Хіт</span></h3>
+                <p class="card-text small">5 днів біля моря, готель 3*.</p>
+                <p class="price">6 200 грн</p>
+                <a href="#" class="btn btn-primary btn-sm">Детальніше</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/lviv.svg" class="card-img-top" alt="Львів">
+              <div class="card-body">
+                <h3 class="card-title h5">Львів</h3>
+                <p class="card-text small">Екскурсії старим містом, 2 дні.</p>
+                <p class="price">1 900 грн</p>
+                <a href="#" class="btn btn-primary btn-sm">Детальніше</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/kyiv.svg" class="card-img-top" alt="Київ">
+              <div class="card-body">
+                <h3 class="card-title h5">Київ</h3>
+                <p class="card-text small">Лавра, Андріївський узвіз, 2 дні.</p>
+                <p class="price">2 100 грн</p>
+                <a href="#" class="btn btn-primary btn-sm">Детальніше</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/egypt.svg" class="card-img-top" alt="Єгипет">
+              <div class="card-body">
+                <h3 class="card-title h5">Єгипет <span class="badge bg-success">-15%</span></h3>
+                <p class="card-text small">7 ночей, все включено.</p>
+                <p class="price">28 000 грн</p>
+                <a href="#" class="btn btn-primary btn-sm">Детальніше</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/turkey.svg" class="card-img-top" alt="Туреччина">
+              <div class="card-body">
+                <h3 class="card-title h5">Туреччина</h3>
+                <p class="card-text small">10 ночей, готель 4* біля моря.</p>
+                <p class="price">35 000 грн</p>
+                <a href="#" class="btn btn-primary btn-sm">Детальніше</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <button class="btn btn-primary">Усі тури</button>
+          <button class="btn btn-outline-primary">Гарячі тури</button>
+          <button class="btn btn-warning">Акції</button>
+          <button class="btn btn-danger btn-sm">Скасувати бронь</button>
+          <button class="btn btn-secondary" disabled>Архів</button>
+        </div>
+
+        <!-- форма -->
+        <div class="card" id="contacts">
+          <div class="card-body">
+            <h2 class="h4">Залишити заявку</h2>
+            <form id="order" class="row g-3" novalidate>
+              <div class="col-md-6">
+                <label for="name" class="form-label">Ім'я</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Введіть ім'я</div>
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label">Телефон</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="bi bi-phone"></i></span>
+                  <input type="tel" class="form-control" id="phone" pattern="[0-9+ ()-]{10,}" required>
+                  <div class="invalid-feedback">Введіть номер телефону</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label for="where" class="form-label">Напрямок</label>
+                <select id="where" class="form-select" required>
+                  <option value="">Оберіть...</option>
+                  <option>Карпати</option>
+                  <option>Море</option>
+                  <option>Закордон</option>
+                </select>
+                <div class="invalid-feedback">Оберіть напрямок</div>
+              </div>
+              <div class="col-md-6">
+                <label for="people" class="form-label">Кількість людей</label>
+                <input type="number" class="form-control" id="people" min="1" max="10" value="2">
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="agree" required>
+                  <label class="form-check-label" for="agree">Погоджуюсь на обробку даних</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-send"></i> Надіслати</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- підвал -->
+  <footer class="bottom py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="logo"><i class="bi bi-airplane-fill"></i> Мандрівка</div>
+          <small>Туристична агенція з 2015 року</small>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h2 class="h6">Контакти</h2>
+          <i class="bi bi-geo-alt"></i> м. Черкаси, вул. Смілянська, 50<br>
+          <i class="bi bi-telephone"></i> +38 (050) 123-45-67
+        </div>
+        <div class="col-md-4">
+          <h2 class="h6">Ми в соцмережах</h2>
+          <a href="#" class="fs-4 me-2" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="fs-4 me-2" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="fs-4" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // перевірка форми засобами Bootstrap
+    document.getElementById('order').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!this.checkValidity()) {
+        e.stopPropagation();
+      } else {
+        alert('Дякуємо! Менеджер зателефонує вам.');
+      }
+      this.classList.add('was-validated');
+    });
+  </script>
+</body>
+</html>

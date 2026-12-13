@@ -1,0 +1,47 @@
+.top {
+  background: #0d47a1;
+}
+
+.logo {
+  color: #ffc107;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.menu {
+  background: #1565c0;
+}
+
+.card-img-top {
+  height: 150px;
+  object-fit: cover;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0d47a1;
+}
+
+.carousel-item {
+  height: 220px;
+  color: white;
+  padding: 60px 40px;
+}
+
+.slide1 {
+  background: linear-gradient(120deg, #2e7d32, #81c784);
+}
+
+.slide2 {
+  background: linear-gradient(120deg, #0277bd, #4fc3f7);
+}
+
+.bottom {
+  background: #0d2a4f;
+  color: #cfd8dc;
+}
+
+.bottom a {
+  color: #ffc107;
+}
